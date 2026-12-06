@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Барбершоп «Латунь»</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body>
+<header><a class="logo" href="#">Латунь</a><a class="cta" href="#book">Записаться</a></header>
+<section class="hero"><div class="stripe"></div><h1>Стрижка, после которой оглядываются</h1>
+<p>Мужской барбершоп на Покровке. Мастера с опытом от 5 лет, горячее полотенце и кофе в подарок.</p>
+<a class="cta big" href="#book">Выбрать время</a></section>
+<section><h2>Прайс</h2><div class="tabs" role="tablist"><button class="on" data-t="hair">Стрижки</button><button data-t="beard">Борода</button><button data-t="care">Уход</button></div>
+<ul class="price" id="price"></ul></section>
+<section><h2>Мастера</h2><div class="grid">
+<div class="card"><i>А</i><b>Артём</b><span>Классика и фейды</span></div>
+<div class="card"><i>Р</i><b>Руслан</b><span>Борода и бритьё</span></div>
+<div class="card"><i>Д</i><b>Денис</b><span>Стрижки ножницами</span></div></div></section>
+<section id="book" class="book"><h2>Онлайн-запись</h2><form>
+<select id="svc"></select><input type="date" required><div class="slots"></div>
+<input placeholder="Телефон" type="tel" required><button class="cta big">Записаться</button><p class="msg" role="status"></p></form></section>
+<footer>Москва, Покровка, 7 · Пн–Вс 10:00–22:00</footer></body></html>
